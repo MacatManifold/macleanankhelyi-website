@@ -378,11 +378,8 @@ body {
   padding: 36px 0;
   border-top: 1px solid color-mix(in srgb, var(--ink) 14%, transparent);
   position: relative;
-  transition: background .3s;
 }
 .timeline__item:first-child { border-top: none; padding-top: 8px; }
-.timeline__item:hover { background: color-mix(in srgb, var(--bg-2) 80%, transparent); }
-.timeline__item:hover .timeline__role { color: var(--accent); }
 
 .timeline__when {
   display: flex;
@@ -406,7 +403,6 @@ body {
   letter-spacing: -0.02em;
   margin: 0 0 6px;
   line-height: 1.1;
-  transition: color .25s;
 }
 .timeline__company {
   font-size: 16px;
@@ -485,14 +481,7 @@ body {
   border-radius: 6px;
   padding: 32px;
   background: var(--bg-2);
-  transition: transform .25s, background .25s, color .25s;
 }
-.edu-card:hover {
-  transform: translateY(-4px);
-  background: var(--ink);
-  color: var(--bg);
-}
-.edu-card:hover .edu-card__years { color: var(--accent); }
 .edu-card__years {
   font-family: var(--f-mono);
   font-size: 13px;
@@ -552,28 +541,15 @@ body {
   color: var(--bg);
   border-radius: 999px;
   letter-spacing: -0.01em;
-  transition: background .2s, color .2s, transform .2s;
-}
-.chips li:hover {
-  background: var(--accent);
-  color: var(--accent-ink);
-  transform: translateY(-2px);
 }
 .chips--outline li {
   background: transparent;
   color: var(--ink);
   border: 1px solid var(--ink);
 }
-.chips--outline li:hover {
-  background: var(--ink);
-  color: var(--bg);
-}
 .chips--gold li {
   background: var(--gold);
   color: #1B1815;
-}
-.chips--gold li:hover {
-  background: var(--accent);
 }
 
 /* =========================
