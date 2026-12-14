@@ -6,19 +6,16 @@
   <title>Maclean Ankhelyi | Product @ Manifold</title>
   <meta name="description" content="Maclean Ankhelyi. Product at Manifold: automated bidding, RFP, and tender acceptance for freight. First hire, carrier sales background, operations by training." />
   <meta name="author" content="Maclean Ankhelyi" />
+  <meta name="theme-color" content="#111315" />
   <link rel="canonical" href="https://macleanankhelyi.com/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23111315'/%3E%3Crect x='10' y='29' width='16' height='6' fill='%23FFC400'/%3E%3Crect x='38' y='29' width='16' height='6' fill='%23FFC400'/%3E%3C/svg%3E" />
 
-  <!-- Favicon (inline SVG, matches the topbar dot) -->
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23F4EFE6'/%3E%3Ccircle cx='32' cy='32' r='16' fill='%23FF4A1C'/%3E%3C/svg%3E" />
-
-  <!-- Open Graph -->
   <meta property="og:title" content="Maclean Ankhelyi" />
   <meta property="og:description" content="Product at Manifold. Automated bidding, RFP, and tender acceptance for freight." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://macleanankhelyi.com/" />
   <meta name="twitter:card" content="summary" />
 
-  <!-- Structured data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -32,351 +29,372 @@
   }
   </script>
 
-  <!-- Fonts -->
+  <!-- Marks the page as script-enabled before first paint, so motion-only styles never hide content without JS -->
+  <script>document.documentElement.classList.add('js');</script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..900,0..100,0..1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Barlow:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&family=Big+Shoulders:opsz,wght@10..72,700..900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
-  <!-- Top bar -->
-  <header class="topbar">
-    <a class="topbar__mark" href="#top" aria-label="Home">
-      <span class="topbar__mark-dot"></span>
-      <span>MA</span>
-    </a>
-    <nav class="topbar__nav" aria-label="Primary">
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#education" class="topbar__wide">Education</a>
-      <a href="#skills" class="topbar__wide">Skills</a>
-      <a href="#outside" class="topbar__wide">Outside work</a>
-      <a href="#contact" class="topbar__cta">Contact</a>
-    </nav>
-  </header>
-
-  <!-- Hero -->
-  <section id="top" class="hero">
-    <h1 class="hero__title">
-      <span class="hero__title-line">Maclean</span>
-      <span class="hero__title-line hero__title-line--accent">
-        <span class="hero__title-rotator" aria-hidden="true">
-          <span>Ankhelyi.</span>
-          <span>builds.</span>
-          <span>ships.</span>
-          <span>listens.</span>
-        </span>
-        <span class="visually-hidden">Ankhelyi</span>
-      </span>
-    </h1>
-
-    <div class="hero__intro">
-      <p>
-        Product at <a href="https://www.manifoldfreight.com/" target="_blank" rel="noopener">Manifold</a>:
-        automated bidding, RFP, and tender acceptance for freight. First hire. Operations by training, freight by trade.
-      </p>
-      <a class="btn btn--primary" href="#experience">See my experience →</a>
+  <!-- Dock door: opens on load, drops and lifts between sections -->
+  <div class="door" id="door" aria-hidden="true">
+    <div class="door__plate">
+      <span class="door__mile" id="doorMile">Dock door</span>
+      <span class="door__name" id="doorName">Maclean Ankhelyi</span>
+      <span class="door__pct" id="doorPct">Loading 000%</span>
     </div>
-  </section>
-
-  <!-- Marquee ticker -->
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee__track">
-      <span>Product</span><span class="marquee__dot">●</span>
-      <span>Customer Success</span><span class="marquee__dot">●</span>
-      <span>Freight &amp; Logistics</span><span class="marquee__dot">●</span>
-      <span>Y Combinator</span><span class="marquee__dot">●</span>
-      <span>Operations Research</span><span class="marquee__dot">●</span>
-      <span>Early-stage startups</span><span class="marquee__dot">●</span>
-      <span>Product</span><span class="marquee__dot">●</span>
-      <span>Customer Success</span><span class="marquee__dot">●</span>
-      <span>Freight &amp; Logistics</span><span class="marquee__dot">●</span>
-      <span>Y Combinator</span><span class="marquee__dot">●</span>
-      <span>Operations Research</span><span class="marquee__dot">●</span>
-      <span>Early-stage startups</span><span class="marquee__dot">●</span>
-    </div>
+    <div class="door__handle"></div>
+    <div class="door__hazard"></div>
   </div>
 
-  <!-- About -->
-  <section id="about" class="section section--about">
-    <div class="section__head">
-      <span class="section__index">01</span>
-      <h2 class="section__title">About</h2>
-    </div>
-    <div class="about__grid">
-      <p class="about__lede">
-        Hi, I'm Maclean. First hire at Manifold, building product for the carriers and
-        brokers I used to work with.
-      </p>
-      <p class="about__body">
-        I started in supplier quality at Siemens, then spent three years in carrier sales at Convoy
-        and Outgo. That's why I stay close to customers: I talk to them directly, dig into the data
-        myself, and turn what I learn into product.
-      </p>
-      <ul class="about__stats">
-        <li><strong>1st</strong><span>hire at Manifold</span></li>
-        <li><strong>30+</strong><span>customers managed</span></li>
-        <li><strong>500K+</strong><span>automated bids placed</span></li>
-        <li><strong>$90M+</strong><span>revenue generated for customers</span></li>
-      </ul>
-    </div>
-  </section>
+  <div class="tape" aria-hidden="true"></div>
 
-  <!-- Experience -->
-  <section id="experience" class="section section--experience">
-    <div class="section__head">
-      <span class="section__index">02</span>
-      <h2 class="section__title">Experience</h2>
-    </div>
+  <div class="bar" id="bar">
+    <header class="bar__in">
+      <div class="brand">
+        <a class="brand__name" href="#top" data-go="top">M. Ankhelyi</a>
+        <span class="brand__mile" id="mileLabel">MILE 00<span> · START</span></span>
+      </div>
+      <nav class="nav" aria-label="Primary">
+        <a class="lk" href="#about" data-go="about">About</a>
+        <a class="lk" href="#experience" data-go="experience">Experience</a>
+        <a class="lk lk--wide" href="#skills" data-go="skills">Skills</a>
+        <a class="lk lk--wide" href="#offduty" data-go="offduty">Off duty</a>
+        <a class="btn btn--hi btn--sm" href="#contact" data-go="contact">Contact</a>
+      </nav>
+    </header>
+    <div class="bar__progress" aria-hidden="true"><i id="progress"></i></div>
+  </div>
 
-    <ol class="timeline">
-      <li class="timeline__item">
-        <div class="timeline__when">
-          <span class="timeline__years">2024 — Now</span>
-          <span class="timeline__dur" data-since="2024-08">2 yrs 4 mo</span>
+  <main>
+
+    <!-- ================= Hero: the highway. Idles as a backdrop, becomes the game ================= -->
+    <section id="top" class="hero" data-stop="MILE 00|Start">
+      <canvas id="road" class="hero__road" role="img" aria-label="A highway at dawn rolling toward the horizon. Take the wheel to drive a truck down it."></canvas>
+
+      <div class="hero__copy">
+        <p class="hero__label">Load no. MA-2026 · Product Manager</p>
+        <h1 class="hero__name">
+          <span class="ln"><span>Maclean</span></span>
+          <span class="ln ln--hi"><span>Ankhelyi</span></span>
+        </h1>
+      </div>
+
+      <div class="hero__dock">
+        <p class="hero__intro">Product at <a href="https://www.manifoldfreight.com/" target="_blank" rel="noopener">Manifold</a>: automated bidding, RFP, and tender acceptance for freight. First hire. Operations by training, freight by trade.</p>
+        <div class="hero__cta">
+          <button class="btn btn--hi" id="playBtn" type="button">Take the wheel <span class="arr tri" aria-hidden="true"></span></button>
+          <a class="btn btn--line" href="#experience" data-go="experience">See my experience <span class="arr" aria-hidden="true">&darr;</span></a>
         </div>
-        <div class="timeline__what">
-          <h3 class="timeline__role">Product Manager</h3>
-          <p class="timeline__company"><a href="https://www.manifoldfreight.com/" target="_blank" rel="noopener">Manifold</a> · Seattle, WA</p>
-          <p class="timeline__desc">
-            Manifold automates spot bidding, contract acceptance, and RFP pricing for carriers and brokers.
-          </p>
-          <p class="timeline__desc">
-            First hire. I've covered product, customer success, GTM, sales, and marketing.
-          </p>
-          <ul class="timeline__points">
-            <li>Manage 30+ customers on a platform with 500k+ automated bids placed and $90M+ in customer revenue generated.</li>
-            <li>Shipped 163 PRs across 6 repositories and 17 projects as a PM.</li>
-            <li>Led the Notifications Manager: batched digests replaced one-off alerts and cut weekly customer email volume 47%.</li>
-            <li>Built 9 auto-bid rule controls, now on 159 live rules at 21 customers.</li>
-            <li>Turned on auto-bidding for two major integrations: 25k+ bids placed, 552 loads won.</li>
-            <li>Onboarded 32 partner-managed carriers.</li>
+      </div>
+
+      <!-- Game layer (hidden until the game starts) -->
+      <div class="hud" id="hud" aria-hidden="true">
+        <div class="hud__cell hud__cell--miles">
+          <span class="hud__k">Miles</span>
+          <span class="hud__v"><b id="hudMiles">0.0</b><small> / <span id="hudTotal">10</span></small></span>
+          <span class="hud__meter"><i id="hudBar"></i></span>
+        </div>
+        <div class="hud__cell"><span class="hud__k">Loads won</span><span class="hud__v" id="hudLoads">0</span></div>
+        <div class="hud__cell"><span class="hud__k">Revenue</span><span class="hud__v" id="hudRev">$0</span></div>
+        <div class="hud__cell"><span class="hud__k">Strikes</span><span class="hud__v hud__strikes" id="hudStrikes"></span></div>
+        <div class="hud__cell hud__cell--auto" id="hudAutoCell"><span class="hud__k">Auto-bid</span><span class="hud__meter"><i id="hudAuto"></i></span></div>
+      </div>
+      <button class="hud__quit" id="quitBtn" type="button">Park it <kbd>Esc</kbd></button>
+
+      <div class="count" id="count" aria-hidden="true">
+        <span class="count__n" id="countN">3</span>
+        <span class="count__keys count__keys--kb">&larr; &rarr; steer · &uarr; hammer down · &darr; brake · P pause</span>
+        <span class="count__keys count__keys--touch">Hold left or right to steer</span>
+      </div>
+      <div class="toast" id="toast" aria-hidden="true"></div>
+
+      <div class="touch" aria-hidden="true">
+        <button type="button" id="steerL" tabindex="-1" aria-label="Steer left"><span class="tri tri--l"></span></button>
+        <button type="button" id="steerR" tabindex="-1" aria-label="Steer right"><span class="tri"></span></button>
+      </div>
+
+      <div class="pause" id="pause" hidden>
+        <p>Paused</p>
+        <button class="btn btn--hi" id="resumeBtn" type="button">Keep trucking <kbd>P</kbd></button>
+      </div>
+
+      <div class="pod" id="pod" role="dialog" aria-labelledby="podTitle" hidden>
+        <div class="pod__head">
+          <div>
+            <p class="pod__title" id="podTitle">Proof of delivery</p>
+            <p class="pod__sub">Load no. MA-2026 · <span id="podBestK">Best run</span> <span id="podBest">$0</span></p>
+          </div>
+          <div class="stamp stamp--pod" id="podStamp">Delivered</div>
+        </div>
+        <dl class="pod__grid">
+          <div><dt>Loads won</dt><dd id="podLoads">0</dd></div>
+          <div><dt>Miles</dt><dd id="podMiles">0.0</dd></div>
+          <div><dt>Strikes</dt><dd id="podStrikes">0</dd></div>
+          <div><dt>Revenue</dt><dd id="podRev">$0</dd></div>
+          <div><dt>On-time bonus</dt><dd id="podBonus">$0</dd></div>
+          <div class="pod__total"><dt>Total</dt><dd id="podTotal">$0</dd></div>
+        </dl>
+        <div class="pod__cta">
+          <button class="btn btn--ink" id="againBtn" type="button">Run it again</button>
+          <a class="btn btn--inkline" href="#contact" data-go="contact">Hire the driver <span class="arr" aria-hidden="true">&rarr;</span></a>
+          <button class="btn btn--inkline" id="backBtn" type="button">Back to the site</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kinetic strip: speed and lean follow scroll speed -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track" id="ticker">
+        <span>Product</span><i></i><span>Customer Success</span><i></i><span>Freight &amp; Logistics</span><i></i><span>Y Combinator</span><i></i><span>Operations Research</span><i></i><span>Early-stage startups</span><i></i>
+        <span>Product</span><i></i><span>Customer Success</span><i></i><span>Freight &amp; Logistics</span><i></i><span>Y Combinator</span><i></i><span>Operations Research</span><i></i><span>Early-stage startups</span><i></i>
+      </div>
+    </div>
+
+    <!-- ================= About ================= -->
+    <section id="about" class="sec sec--hi" data-stop="MILE 01|About">
+      <div class="wrap">
+        <header class="sec__head">
+          <span class="sec__mile">Mile 01</span>
+          <h2 class="sec__title">About</h2>
+          <span class="sec__code" aria-hidden="true"></span>
+        </header>
+
+        <p class="lede" id="lede">Hi, I'm Maclean. First hire at Manifold, building product for the carriers and brokers I used to work with.</p>
+
+        <div class="about__grid">
+          <p class="about__body" data-rv>I started in supplier quality at Siemens, then spent three years in carrier sales at Convoy and Outgo. That's why I stay close to customers: I talk to them directly, dig into the data myself, and turn what I learn into product.</p>
+
+          <div class="manifest" id="manifest" data-rv>
+            <div class="manifest__head">
+              <p>Proof of delivery<br /><span>Shipper: Manifold · 2024 to now</span></p>
+              <div class="stamp" id="stamp" aria-hidden="true">Delivered</div>
+            </div>
+            <dl class="manifest__grid">
+              <div><dt>Hire</dt><dd><span class="odo" data-odo="1st">1st</span></dd><dd class="manifest__sub">at Manifold</dd></div>
+              <div><dt>Customers</dt><dd><span class="odo" data-odo="30+">30+</span></dd><dd class="manifest__sub">managed</dd></div>
+              <div><dt>Automated bids</dt><dd><span class="odo odo--hi" data-odo="500K+">500K+</span></dd><dd class="manifest__sub">placed</dd></div>
+              <div><dt>Customer revenue</dt><dd><span class="odo odo--hi" data-odo="$90M+">$90M+</span></dd><dd class="manifest__sub">generated</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Experience: Manifold ================= -->
+    <section id="experience" class="sec sec--ink" data-stop="MILE 02|Experience">
+      <div class="wrap">
+        <header class="sec__head">
+          <span class="sec__mile">Mile 02</span>
+          <h2 class="sec__title">Experience</h2>
+          <span class="sec__code" aria-hidden="true"></span>
+        </header>
+
+        <div class="now">
+          <p class="now__co" data-rv="wipe"><a href="https://www.manifoldfreight.com/" target="_blank" rel="noopener">Manifold</a></p>
+          <div class="now__meta" data-rv>
+            <div>
+              <h3>Product Manager</h3>
+              <p class="now__when">2024 to now · <span data-since="2024-08">2 yrs 4 mo</span></p>
+            </div>
+            <p>Manifold automates spot bidding, contract acceptance, and RFP pricing for carriers and brokers. First hire. I've covered product, customer success, GTM, sales, and marketing.</p>
+          </div>
+        </div>
+
+        <ol class="hauls">
+          <li class="haul" data-rv="wipe">
+            <span class="haul__n" aria-hidden="true">01</span>
+            <span class="haul__fig" aria-hidden="true"><b>30+</b><i>customers</i></span>
+            <p>Manage 30+ customers on a platform with 500k+ automated bids placed and $90M+ in customer revenue generated.</p>
+          </li>
+          <li class="haul" data-rv="wipe">
+            <span class="haul__n" aria-hidden="true">02</span>
+            <span class="haul__fig" aria-hidden="true"><b>163</b><i>PRs shipped</i></span>
+            <p>Shipped 163 PRs across 6 repositories and 17 projects as a PM.</p>
+          </li>
+          <li class="haul" data-rv="wipe">
+            <span class="haul__n" aria-hidden="true">03</span>
+            <span class="haul__fig" aria-hidden="true"><b>47%</b><i>less email</i></span>
+            <p>Led the Notifications Manager: batched digests replaced one-off alerts and cut weekly customer email volume 47%.</p>
+          </li>
+          <li class="haul" data-rv="wipe">
+            <span class="haul__n" aria-hidden="true">04</span>
+            <span class="haul__fig" aria-hidden="true"><b>9</b><i>rule controls</i></span>
+            <p>Built 9 auto-bid rule controls, now on 159 live rules at 21 customers.</p>
+          </li>
+          <li class="haul" data-rv="wipe">
+            <span class="haul__n" aria-hidden="true">05</span>
+            <span class="haul__fig" aria-hidden="true"><b>552</b><i>loads won</i></span>
+            <p>Turned on auto-bidding for two major integrations: 25k+ bids placed, 552 loads won.</p>
+          </li>
+          <li class="haul" data-rv="wipe">
+            <span class="haul__n" aria-hidden="true">06</span>
+            <span class="haul__fig" aria-hidden="true"><b>32</b><i>carriers onboarded</i></span>
+            <p>Onboarded 32 partner-managed carriers.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= The backhaul: earlier roles, scrolls sideways when pinned ================= -->
+    <section id="route" class="route" data-stop="MILE 03|The backhaul" aria-labelledby="routeTitle">
+      <div class="route__pin">
+        <header class="route__head wrap">
+          <div class="sec__head">
+            <span class="sec__mile">Mile 03</span>
+            <h2 class="sec__title" id="routeTitle">The backhaul</h2>
+            <span class="sec__code" aria-hidden="true"></span>
+          </div>
+          <p class="route__sub">How I got here, newest first.</p>
+        </header>
+
+        <div class="route__track" id="routeTrack">
+          <article class="stop" data-year="2023">
+            <span class="stop__yr" aria-hidden="true">2023</span>
+            <p class="stop__when">2023 to 2024 · 10 mo</p>
+            <h3>Carrier Sales Representative</h3>
+            <p class="stop__co">Outgo</p>
+            <p>Freight factoring startup. Built a sales pipeline for small carriers (1-3 trucks) and closed deals.</p>
+          </article>
+          <article class="stop" data-year="2021">
+            <span class="stop__yr" aria-hidden="true">2021</span>
+            <p class="stop__when">2021 to 2023 · 2 yrs 3 mo</p>
+            <h3>Carrier Sales / Brokerage Ops</h3>
+            <p class="stop__co">Convoy</p>
+            <p>Digital freight network. Owned long-haul and enterprise carrier sales strategy, managing a quarterly book worth over $250k.</p>
+          </article>
+          <article class="stop" data-year="2019">
+            <span class="stop__yr" aria-hidden="true">2019</span>
+            <p class="stop__when">2019 to 2021 · 1 yr 11 mo</p>
+            <h3>Supplier Quality Engineer</h3>
+            <p class="stop__co">Siemens Mobility</p>
+            <p>Managed supplier quality for electro-mechanical systems on heavy-rail passenger cars.</p>
+          </article>
+          <article class="stop" data-year="2015">
+            <span class="stop__yr" aria-hidden="true">2015</span>
+            <p class="stop__when">2015 to 2019 · 4 yrs 2 mo</p>
+            <h3>Founder</h3>
+            <p class="stop__co">Third Estate Records</p>
+            <p>Founded an independent electronic label that promoted and distributed a collective of musicians.</p>
+          </article>
+          <article class="stop stop--origin" data-year="2015">
+            <span class="stop__yr" aria-hidden="true">Origin</span>
+            <p class="stop__when">2015 to 2019</p>
+            <h3>University of Portland</h3>
+            <p class="stop__co">B.B.A., Operations &amp; Technology Management</p>
+          </article>
+        </div>
+
+        <div class="route__road" aria-hidden="true">
+          <span class="route__tread route__tread--a"></span>
+          <span class="route__lane"></span>
+          <span class="route__tread route__tread--b"></span>
+          <span class="route__pin-mark"></span>
+          <span class="route__year">Backhaul · <b id="routeYear">2023</b></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Skills: the load board ================= -->
+    <section id="skills" class="sec sec--paper" data-stop="MILE 04|Skills">
+      <div class="wrap">
+        <header class="sec__head">
+          <span class="sec__mile">Mile 04</span>
+          <h2 class="sec__title">Skills</h2>
+          <span class="sec__code" aria-hidden="true"></span>
+        </header>
+
+        <div class="board" id="board">
+          <div class="board__row">
+            <h3 class="board__k">What I haul</h3>
+            <ul class="chips chips--ink">
+              <li>Product Management</li><li>Product Design</li><li>Customer Success</li><li>GTM Strategy</li><li>Carrier Sales</li><li>Freight &amp; Logistics</li><li>Operations Research</li>
+            </ul>
+          </div>
+          <div class="board__row">
+            <h3 class="board__k">Equipment</h3>
+            <ul class="chips chips--line">
+              <li>SQL (PostgreSQL)</li><li>Python</li><li>PostHog</li><li>HubSpot</li><li>Linear</li><li>HTML / JS</li>
+            </ul>
+          </div>
+          <div class="board__row">
+            <h3 class="board__k">Endorsements</h3>
+            <ul class="chips chips--hi">
+              <li>CAPM</li><li>Data Science Methodology</li><li>Python for Data Science &amp; AI</li><li>Eagle Scout</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Off duty ================= -->
+    <section id="offduty" class="sec sec--ink" data-stop="MILE 05|Off duty">
+      <div class="wrap">
+        <header class="sec__head">
+          <span class="sec__mile">Mile 05</span>
+          <h2 class="sec__title">Off duty</h2>
+          <span class="sec__code" aria-hidden="true"></span>
+        </header>
+
+        <!-- A driver's daily log grid; the duty line draws itself as you scroll -->
+        <div class="hos" id="hos" aria-hidden="true">
+          <svg viewBox="70 0 920 190" preserveAspectRatio="none">
+            <g class="hos__grid">
+              <line x1="70" y1="10" x2="990" y2="10" /><line x1="70" y1="55" x2="990" y2="55" /><line x1="70" y1="100" x2="990" y2="100" /><line x1="70" y1="145" x2="990" y2="145" /><line x1="70" y1="190" x2="990" y2="190" />
+            </g>
+            <g class="hos__ticks" id="hosTicks"></g>
+            <path id="hosLine" class="hos__line" pathLength="1" d="M70 32 H262 V167 H281 V122 H453 V32 H472 V122 H645 V167 H664 V32 H990" />
+          </svg>
+          <div class="hos__rows"><span>Off</span><span>SB</span><span>D</span><span>On</span></div>
+        </div>
+
+        <div class="cards">
+          <article class="card" data-rv="wipe">
+            <p class="card__k">On deck</p>
+            <h3>Swim coach</h3>
+            <p>13 years on deck. I coach JV at Vista del Lago, my old high school.</p>
+          </article>
+          <article class="card" data-rv="wipe">
+            <p class="card__k">In the studio</p>
+            <h3>Music</h3>
+            <p>Founded an electronic label in college. Still producing.</p>
+          </article>
+          <article class="card" data-rv="wipe">
+            <p class="card__k">On the road</p>
+            <h3>Running</h3>
+            <p>Training for a full marathon in December 2027.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Contact ================= -->
+    <section id="contact" class="sec sec--hi contact" data-stop="DISPATCH|Contact">
+      <div class="wrap">
+        <p class="contact__k">Dispatch · Channel 19</p>
+        <h2 class="contact__title" data-rv="wipe">Get in touch</h2>
+        <div class="contact__grid">
+          <p class="contact__lede">Hiring for product or operations, or just want to talk freight and startups? I'd love to hear from you.</p>
+          <ul class="contact__list">
+            <li><span>Email</span><a href="mailto:macleanankhelyi@gmail.com">macleanankhelyi@gmail.com</a></li>
+            <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/macleanankhelyi/" target="_blank" rel="noopener">linkedin.com/in/macleanankhelyi</a></li>
+            <li><span>Company</span><a href="https://www.manifoldfreight.com/" target="_blank" rel="noopener">manifoldfreight.com</a></li>
           </ul>
-          <ul class="timeline__tags">
-            <li>Y Combinator</li>
-            <li>New Stack Ventures</li>
-            <li>Bid Automation</li>
-          </ul>
         </div>
-      </li>
+      </div>
+    </section>
+  </main>
 
-      <li class="timeline__item">
-        <div class="timeline__when">
-          <span class="timeline__years">2025 — Now</span>
-          <span class="timeline__dur" data-since="2025-01">1 yr 11 mo</span>
-        </div>
-        <div class="timeline__what">
-          <h3 class="timeline__role">Swim Coach</h3>
-          <p class="timeline__company">Vista del Lago High School · Folsom, CA</p>
-        </div>
-      </li>
-
-      <li class="timeline__item">
-        <div class="timeline__when">
-          <span class="timeline__years">2023 — 2024</span>
-          <span class="timeline__dur">10 mo</span>
-        </div>
-        <div class="timeline__what">
-          <h3 class="timeline__role">Carrier Sales Representative</h3>
-          <p class="timeline__company">Outgo · Seattle, WA</p>
-          <p class="timeline__desc">
-            Freight factoring startup. Built a sales pipeline for small carriers (1-3 trucks) and closed deals.
-          </p>
-        </div>
-      </li>
-
-      <li class="timeline__item">
-        <div class="timeline__when">
-          <span class="timeline__years">2021 — 2023</span>
-          <span class="timeline__dur">2 yrs 3 mo</span>
-        </div>
-        <div class="timeline__what">
-          <h3 class="timeline__role">Carrier Sales / Brokerage Ops</h3>
-          <p class="timeline__company">Convoy Inc · Seattle, WA</p>
-          <p class="timeline__desc">
-            Digital freight network. Owned long-haul and enterprise carrier sales strategy, managing a
-            quarterly book worth over $250k.
-          </p>
-        </div>
-      </li>
-
-      <li class="timeline__item">
-        <div class="timeline__when">
-          <span class="timeline__years">2019 — 2021</span>
-          <span class="timeline__dur">1 yr 11 mo</span>
-        </div>
-        <div class="timeline__what">
-          <h3 class="timeline__role">Supplier Quality Engineer</h3>
-          <p class="timeline__company">Siemens · Sacramento, CA</p>
-          <p class="timeline__desc">
-            Managed supplier quality for electro-mechanical systems on heavy-rail passenger cars at Siemens Mobility.
-          </p>
-        </div>
-      </li>
-
-      <li class="timeline__item">
-        <div class="timeline__when">
-          <span class="timeline__years">2015 — 2019</span>
-          <span class="timeline__dur">4 yrs 2 mo</span>
-        </div>
-        <div class="timeline__what">
-          <h3 class="timeline__role">Founder</h3>
-          <p class="timeline__company">Third Estate Records · Portland, OR</p>
-          <p class="timeline__desc">
-            Founded an independent electronic label that promoted and distributed a collective of musicians.
-          </p>
-        </div>
-      </li>
-
-      <li class="timeline__item">
-        <div class="timeline__when">
-          <span class="timeline__years">2009 — 2017</span>
-          <span class="timeline__dur">8 yrs 5 mo</span>
-        </div>
-        <div class="timeline__what">
-          <h3 class="timeline__role">Assistant Head Swim Coach</h3>
-          <p class="timeline__company">Folsom Sea Otter Swim Club · Folsom, CA</p>
-          <p class="timeline__desc">
-            Grew from volunteer to assistant head coach.
-          </p>
-        </div>
-      </li>
-    </ol>
-  </section>
-
-  <!-- Education -->
-  <section id="education" class="section section--education">
-    <div class="section__head">
-      <span class="section__index">03</span>
-      <h2 class="section__title">Education</h2>
-    </div>
-    <div class="edu__grid edu__grid--single">
-      <article class="edu-card">
-        <p class="edu-card__years">2015 — 2019</p>
-        <h3 class="edu-card__school">University of Portland</h3>
-        <p class="edu-card__degree">B.B.A., Operations &amp; Technology Management</p>
-      </article>
-    </div>
-  </section>
-
-  <!-- Skills -->
-  <section id="skills" class="section section--skills">
-    <div class="section__head">
-      <span class="section__index">04</span>
-      <h2 class="section__title">Skills &amp; Certifications</h2>
-    </div>
-
-    <div class="skills__group">
-      <h3 class="skills__label">Top Skills</h3>
-      <ul class="chips">
-        <li>Product Management</li>
-        <li>Product Design</li>
-        <li>Customer Success</li>
-        <li>GTM Strategy</li>
-        <li>Carrier Sales</li>
-        <li>Freight &amp; Logistics</li>
-        <li>Operations Research</li>
-      </ul>
-    </div>
-
-    <div class="skills__group">
-      <h3 class="skills__label">Tools</h3>
-      <ul class="chips chips--outline">
-        <li>SQL (PostgreSQL)</li>
-        <li>Python</li>
-        <li>PostHog</li>
-        <li>HubSpot</li>
-        <li>Linear</li>
-        <li>HTML / JS</li>
-      </ul>
-    </div>
-
-    <div class="skills__group">
-      <h3 class="skills__label">Certifications</h3>
-      <ul class="chips chips--outline">
-        <li>Data Science Methodology</li>
-        <li>CAPM</li>
-        <li>Python for Data Science &amp; AI</li>
-      </ul>
-    </div>
-
-    <div class="skills__group">
-      <h3 class="skills__label">Honors</h3>
-      <ul class="chips chips--gold">
-        <li>Eagle Scout</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- Outside work -->
-  <section id="outside" class="section section--outside">
-    <div class="section__head">
-      <span class="section__index">05</span>
-      <h2 class="section__title">Outside work</h2>
-    </div>
-    <div class="edu__grid edu__grid--three">
-      <article class="edu-card">
-        <p class="edu-card__years">On deck</p>
-        <h3 class="edu-card__school">Swim coach</h3>
-        <p class="edu-card__degree">
-          13 years on deck. I coach JV at Vista del Lago, my old high school.
-        </p>
-      </article>
-      <article class="edu-card">
-        <p class="edu-card__years">In the studio</p>
-        <h3 class="edu-card__school">Music</h3>
-        <p class="edu-card__degree">
-          Founded an electronic label in college. Still producing.
-        </p>
-      </article>
-      <article class="edu-card">
-        <p class="edu-card__years">On the road</p>
-        <h3 class="edu-card__school">Running &amp; lifting</h3>
-        <p class="edu-card__degree">
-          Training for a full marathon in December 2027.
-        </p>
-      </article>
-    </div>
-  </section>
-
-  <!-- Contact -->
-  <section id="contact" class="section section--contact">
-    <div class="section__head">
-      <span class="section__index">06</span>
-      <h2 class="section__title">Get in touch</h2>
-    </div>
-
-    <div class="contact">
-      <p class="contact__lede">
-        Hiring for product or operations, or just want to talk freight and startups?
-        I'd love to hear from you.
-      </p>
-
-      <ul class="contact__list">
-        <li>
-          <span class="contact__key">Email</span>
-          <a href="mailto:macleanankhelyi@gmail.com">macleanankhelyi@gmail.com</a>
-        </li>
-        <li>
-          <span class="contact__key">LinkedIn</span>
-          <a href="https://www.linkedin.com/in/macleanankhelyi/" target="_blank" rel="noopener">linkedin.com/in/macleanankhelyi</a>
-        </li>
-        <li>
-          <span class="contact__key">Company</span>
-          <a href="https://www.manifoldfreight.com/" target="_blank" rel="noopener">manifoldfreight.com</a>
-        </li>
-      </ul>
-    </div>
-  </section>
-
+  <div class="tape" aria-hidden="true"></div>
   <footer class="footer">
-    <div class="footer__row">
-      <span>© <span id="year">2026</span> Maclean Ankhelyi</span>
-    </div>
+    <span>&copy; <span id="year">2026</span> Maclean Ankhelyi</span>
+    <button class="footer__play" id="playBtn2" type="button">One more run <span class="arr tri" aria-hidden="true"></span></button>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="game.js"></script>
+  <script src="script.js" onerror="document.documentElement.classList.remove('js')"></script>
 </body>
 </html>
