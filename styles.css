@@ -333,8 +333,8 @@ body {
 }
 .about__stats {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px 24px;
   align-self: end;
 }
 .about__stats li {
@@ -361,9 +361,9 @@ body {
 
 @media (max-width: 800px) {
   .about__grid { grid-template-columns: 1fr; }
-  .about__stats { grid-template-columns: repeat(3, 1fr); }
+  .about__stats { grid-template-columns: repeat(4, 1fr); }
 }
-@media (max-width: 480px) {
+@media (max-width: 640px) {
   .about__stats { grid-template-columns: 1fr 1fr; }
 }
 
